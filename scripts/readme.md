@@ -34,7 +34,7 @@ Uses SQLAlchemy to upload all tables into Snowflake in chunks for reliability.
 
 Creates necessary surrogate keys and foreign key references.
 
-## ⚙️ Configuration – config.json
+##  Configuration – config.json
 
 Store your credentials in a config.json file in this format:
 
@@ -51,7 +51,7 @@ Store your credentials in a config.json file in this format:
 
 This file is used to connect to both Azure and Snowflake across the two notebooks.
 
-## 🚀 How to Run
+##  How to Run
 
 ### 1. Extraction Phase:
 
@@ -73,7 +73,7 @@ Create dimension and fact tables.
 
 Upload tables to Snowflake using chunked batch inserts.
 
-## ✅ Output
+##  Output
 
 At the end of the process, your Snowflake warehouse will contain:
 
